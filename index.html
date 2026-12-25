@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>ReflexLab — Reaction Time &amp; Circle Clicking</title>
+  <meta name="description" content="Test your speed. Challenge your reflexes. Measure your reaction time and see how many targets you can hit in 30 seconds.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ReflexLab">
+  <meta property="og:title" content="ReflexLab — The Reflex Training Lab">
+  <meta property="og:description" content="Test your speed. Challenge your reflexes. Measure your reaction time and see how many targets you can hit in 30 seconds.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23856aee'/%3E%3Cpath d='m18 5-11 13h8l-1 9 11-13h-8z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-bolt" viewBox="0 0 24 24"><path d="m13.5 2.5-9 11h7l-1 8 9-11h-7z"/></symbol>
+    <symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-trophy" viewBox="0 0 24 24"><path d="M8 21h8m-4-5v5M7 4h10v6a5 5 0 0 1-10 0zm0 2H4v2a4 4 0 0 0 4 4m9-6h3v2a4 4 0 0 1-4 4"/></symbol>
+    <symbol id="icon-chart" viewBox="0 0 24 24"><path d="M5 20v-6m7 6V4m7 16V9"/></symbol>
+    <symbol id="icon-refresh" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-.8 6M20 4v6h-6"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="icon-device" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></symbol>
+    <symbol id="icon-keyboard" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h.01m5 0h.01m5 0h.01M8 14h8"/></symbol>
+    <symbol id="icon-wave" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="ReflexLab home">
+        <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#icon-bolt"/></svg></span>
+        <span>Reflex<span class="brand-accent">Lab</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#reaction">Reaction Test</a>
+        <a href="#circle">Circle Challenge</a>
+        <a href="#about">About</a>
+      </nav>
+      <span class="online"><span></span> LAB ONLINE</span>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <div class="view" id="home">
+      <section class="hero" aria-labelledby="home-title">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="shell hero-inner">
+          <svg class="hero-instrument hero-radar" viewBox="0 0 170 170" fill="none" aria-hidden="true">
+            <circle cx="85" cy="85" r="68" stroke="currentColor" stroke-dasharray="2 6"/>
+            <circle cx="85" cy="85" r="49" stroke="currentColor"/>
+            <circle cx="85" cy="85" r="28" stroke="currentColor"/>
+            <path d="M85 8v154M8 85h154M85 85l38-31" stroke="currentColor" opacity=".65"/>
+            <circle cx="85" cy="85" r="4" fill="currentColor"/><circle cx="123" cy="54" r="4" fill="currentColor"/>
+            <path d="M15 26v-9h9m122 0h9v9M15 144v9h9m122 0h9v-9" stroke="currentColor"/>
+          </svg>
+          <svg class="hero-instrument hero-wave" viewBox="0 0 178 132" fill="none" aria-hidden="true">
+            <path d="M12 23h154v86H12zM12 44h154M12 66h154M12 88h154M38 23v86m26-86v86m25-86v86m25-86v86m26-86v86" stroke="currentColor" opacity=".28"/>
+            <path d="M4 66h44l10-13 13 35 20-56 14 49 11-15h58" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="91" cy="32" r="4" fill="currentColor"/>
+            <path d="M12 17V9h8m138 0h8v8M12 115v8h8m138 0h8v-8" stroke="currentColor"/>
+          </svg>
+          <div class="hero-content">
+            <p class="hero-tag"><svg class="icon" aria-hidden="true"><use href="#icon-wave"/></svg> THE REFLEX TRAINING LAB</p>
+            <h1 id="home-title" tabindex="-1">Reflex<span>Lab</span></h1>
+            <p class="hero-subtitle">Test your speed. Challenge your reflexes.</p>
+            <p class="hero-detail">Two tests. One goal: get a little faster each time.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="shell home-content">
+        <noscript><p class="noscript">Enable JavaScript to play the reflex tests.</p></noscript>
+        <section aria-labelledby="tests-title">
+          <div class="section-heading">
+            <div><p class="eyebrow"><span>01</span> / TRAINING</p><h2 id="tests-title">Choose your test</h2></div>
+            <span class="section-note">02 MODES AVAILABLE</span>
+          </div>
+          <div class="test-grid">
+            <article class="test-card reaction-theme">
+              <div class="card-visual">
+                <span class="visual-label">SIGNAL / 01</span>
+                <span class="visual-detail" aria-hidden="true">+&ensp;+&ensp;+</span>
+                <svg class="module-art bolt-art" viewBox="0 0 300 160" fill="none" aria-hidden="true">
+                  <circle cx="150" cy="80" r="63" class="art-outer" stroke-dasharray="2 5"/>
+                  <circle cx="150" cy="80" r="49" class="art-inner"/>
+                  <path d="M88 80H32l-8-8H9m203 8h56l8 8h15M150 13v12m0 110v12" class="art-guide"/>
+                  <path d="M85 56h-8v-8m8 56h-8v8m138-56h8v-8m-8 56h8v8" class="art-guide"/>
+                  <path d="m157 42-32 43h22l-5 33 33-47h-22z" class="bolt-back"/>
+                  <path d="m157 42-32 43h22l-5 33 33-47h-22z" class="bolt-core"/>
+                  <circle cx="88" cy="80" r="2.5" class="art-node"/><circle cx="212" cy="80" r="2.5" class="art-node"/>
+                </svg>
+              </div>
+              <div class="card-body">
+                <h3>Reaction Time Test</h3>
+                <p>Wait for the panel to turn green, then click as fast as you can.</p>
+                <div class="card-meta"><span><svg class="icon" aria-hidden="true"><use href="#icon-trophy"/></svg> Best <strong data-stat="reaction-best">—</strong></span><span>Latest <strong data-stat="reaction-latest">—</strong></span></div>
+                <a class="button card-button" href="#reaction">Start Reaction Test <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+              </div>
+            </article>
+            <article class="test-card circle-theme">
+              <div class="card-visual">
+                <span class="visual-label">TARGET / 02</span>
+                <span class="visual-detail" aria-hidden="true">+&ensp;+&ensp;+</span>
+                <svg class="module-art target-art" viewBox="0 0 300 160" fill="none" aria-hidden="true">
+                  <path d="M32 80h236M150 12v136" class="art-guide" stroke-dasharray="3 5"/>
+                  <circle cx="150" cy="80" r="60" class="art-outer" stroke-dasharray="2 5"/>
+                  <circle cx="150" cy="80" r="46" class="art-inner"/>
+                  <circle cx="150" cy="80" r="31" class="target-ring"/>
+                  <circle cx="150" cy="80" r="16" class="target-ring"/>
+                  <circle cx="150" cy="80" r="5" class="art-node"/>
+                  <path d="M150 24v21m0 70v21M94 80h21m70 0h21" class="target-ring"/>
+                  <circle cx="74" cy="57" r="5" class="art-outer"/><circle cx="227" cy="105" r="8" class="art-outer"/>
+                  <circle cx="249" cy="44" r="2" class="art-node"/><circle cx="55" cy="113" r="2" class="art-node"/>
+                </svg>
+              </div>
+              <div class="card-body">
+                <h3>Circle Clicking Challenge</h3>
+                <p>Hit as many circles as you can before the 30-second clock runs out.</p>
+                <div class="card-meta"><span><svg class="icon" aria-hidden="true"><use href="#icon-trophy"/></svg> Best <strong data-stat="circle-best">—</strong></span><span>Latest <strong data-stat="circle-latest">—</strong></span></div>
+                <a class="button card-button" href="#circle">Start Circle Challenge <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="records-section" aria-labelledby="records-title">
+          <div class="section-heading">
+            <div><p class="eyebrow"><span>02</span> / TELEMETRY</p><h2 id="records-title">Your records</h2></div>
+            <span class="section-note storage-note"><svg class="icon" aria-hidden="true"><use href="#icon-device"/></svg> <span data-storage-note>SAVED ON THIS DEVICE</span></span>
+          </div>
+          <dl class="records-grid">
+            <div><dt>Latest reaction</dt><dd data-stat="reaction-latest">—</dd></div>
+            <div><dt>Best reaction</dt><dd data-stat="reaction-best">—</dd></div>
+            <div><dt>Total circles clicked</dt><dd data-stat="circle-total">0</dd></div>
+            <div><dt>Best circle score</dt><dd data-stat="circle-best">—</dd></div>
+            <div><dt>Completed attempts</dt><dd data-stat="attempts">0</dd></div>
+          </dl>
+        </section>
+      </div>
+    </div>
+
+    <section class="shell view subpage reaction-theme" id="reaction" aria-labelledby="reaction-title" hidden>
+      <a class="back-link" href="#home"><svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg> All tests</a>
+      <p class="eyebrow"><span>01</span> / SIGNAL TEST</p>
+      <h1 id="reaction-title" tabindex="-1">Reaction Time Test</h1>
+      <p class="subpage-intro">Wait on red. Respond as fast as you can when the green panel says “CLICK NOW!”</p>
+      <div class="game-layout">
+        <div class="game-box">
+          <button class="reaction-pad arena" id="reaction-pad" type="button" data-state="idle" aria-describedby="reaction-keys">
+            <svg class="pad-icon icon" aria-hidden="true"><use href="#icon-bolt"/></svg>
+            <span class="pad-title" id="reaction-message">Ready to test?</span>
+            <span class="pad-hint" id="reaction-hint">Start when you’re ready.</span>
+          </button>
+          <p class="visually-hidden" role="status" id="reaction-status"></p>
+          <div class="game-controls">
+            <button class="button primary-button" id="reaction-start" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-play"/></svg> <span>Start test</span></button>
+            <button class="button secondary-button" id="reaction-restart" type="button" disabled><svg class="icon" aria-hidden="true"><use href="#icon-refresh"/></svg> Restart</button>
+          </div>
+          <p class="keys-note" id="reaction-keys"><svg class="icon" aria-hidden="true"><use href="#icon-keyboard"/></svg> When the panel is focused, press <kbd>Space</kbd> or <kbd>Enter</kbd>.</p>
+        </div>
+        <aside class="game-sidebar" aria-labelledby="reaction-records">
+          <h2 id="reaction-records"><svg class="icon" aria-hidden="true"><use href="#icon-chart"/></svg> Reaction records</h2>
+          <dl class="side-stats">
+            <div><dt>Personal best</dt><dd data-stat="reaction-best">—</dd></div>
+            <div><dt>Latest valid time</dt><dd data-stat="reaction-latest">—</dd></div>
+            <div><dt>Attempts</dt><dd data-stat="reaction-attempts">0</dd></div>
+          </dl>
+          <h3>Last 5 attempts</h3>
+          <ol class="attempt-list" id="reaction-history" reversed><li class="empty-attempt">No attempts yet.</li></ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="shell view subpage circle-theme" id="circle" aria-labelledby="circle-title" hidden>
+      <a class="back-link" href="#home"><svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg> All tests</a>
+      <p class="eyebrow"><span>02</span> / TARGET TEST</p>
+      <h1 id="circle-title" tabindex="-1">Circle Clicking Challenge</h1>
+      <p class="subpage-intro">Hit the green circle to spawn the next one. How many can you hit in 30 seconds?</p>
+      <div class="game-layout">
+        <div class="game-box">
+          <dl class="round-hud">
+            <div><dt><svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg> Time left</dt><dd id="circle-time">30 s</dd></div>
+            <div><dt><svg class="icon" aria-hidden="true"><use href="#icon-target"/></svg> Score</dt><dd id="circle-score">0</dd></div>
+          </dl>
+          <div class="time-track" aria-hidden="true"><div id="circle-progress"></div></div>
+          <div class="arena circle-arena" id="circle-arena" data-state="idle" role="region" aria-label="Circle challenge play area">
+            <div class="arena-prompt" id="circle-prompt">
+              <svg class="pad-icon icon" aria-hidden="true"><use href="#icon-target"/></svg>
+              <span class="pad-title" id="circle-message">Ready for a round?</span>
+              <span class="pad-hint" id="circle-hint">One target at a time. You have 30 seconds.</span>
+            </div>
+            <button class="circle-target" id="circle-target" type="button" aria-label="Hit the active circle" hidden><span></span></button>
+          </div>
+          <p class="visually-hidden" role="status" id="circle-status"></p>
+          <div class="game-controls">
+            <button class="button primary-button" id="circle-start" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-play"/></svg> <span>Start challenge</span></button>
+            <button class="button secondary-button" id="circle-restart" type="button" disabled><svg class="icon" aria-hidden="true"><use href="#icon-refresh"/></svg> Restart</button>
+          </div>
+          <p class="keys-note"><svg class="icon" aria-hidden="true"><use href="#icon-keyboard"/></svg> When the circle is focused, press <kbd>Space</kbd> or <kbd>Enter</kbd> to hit it.</p>
+        </div>
+        <aside class="game-sidebar" aria-labelledby="circle-records">
+          <h2 id="circle-records"><svg class="icon" aria-hidden="true"><use href="#icon-chart"/></svg> Circle records</h2>
+          <dl class="side-stats">
+            <div><dt>Highest score</dt><dd data-stat="circle-best">—</dd></div>
+            <div><dt>Latest score</dt><dd data-stat="circle-latest">—</dd></div>
+            <div><dt>Total hits</dt><dd data-stat="circle-total">0</dd></div>
+            <div><dt>Completed rounds</dt><dd data-stat="circle-attempts">0</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="shell view subpage about-page" id="about" aria-labelledby="about-title" hidden>
+      <a class="back-link" href="#home"><svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg> All tests</a>
+      <p class="eyebrow"><span>03</span> / LAB NOTES</p>
+      <h1 id="about-title" tabindex="-1">About ReflexLab</h1>
+      <p class="subpage-intro">Two short tests to measure your speed and give you a personal best to beat.</p>
+      <div class="about-grid">
+        <article><h2><svg class="icon" aria-hidden="true"><use href="#icon-bolt"/></svg> Reaction Time</h2><p>Respond as soon as the panel turns green and says “CLICK NOW!” Clicking too soon counts as an attempt but doesn’t change your best time.</p><a href="#reaction">Open the reaction test <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a></article>
+        <article><h2><svg class="icon" aria-hidden="true"><use href="#icon-target"/></svg> Circle Challenge</h2><p>Each hit is worth one point. Your high score comes from completed 30-second rounds; every hit counts toward your lifetime total.</p><a href="#circle">Open the circle challenge <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a></article>
+        <article><h2><svg class="icon" aria-hidden="true"><use href="#icon-device"/></svg> Your records stay here</h2><p>Scores are saved in this browser, not sent to a server. To compare your times fairly, use the same device and input method.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="#home" aria-label="ReflexLab home"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#icon-bolt"/></svg></span><span>Reflex<span class="brand-accent">Lab</span></span></a>
+      <p>A small lab for quick reflexes.</p>
+      <a class="footer-link" href="#about">About the lab <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

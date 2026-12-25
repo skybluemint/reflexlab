@@ -1,0 +1,1 @@
+Reflexlab - Reaction Time & Circle Clicking web application. Two interactive reflex tests with browser-saved records. Technologies: HTML5, CSS3, JavaScript, Git/Github, Docker (nginx:alpine), and Linux server deployment with SSH and firewall configuration.
